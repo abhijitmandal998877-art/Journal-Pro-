@@ -1,0 +1,6 @@
+{
+  "name": "Journal Pro",
+  "description": "Maintain baki and due records for customer accounts with instant transaction history, settings management, and developer contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
